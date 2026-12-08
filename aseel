@@ -1,0 +1,40 @@
+
+# Titanic Survival Prediction
+
+## Project Description
+A beginner Machine Learning project that predicts whether a passenger survived the Titanic disaster.
+
+## Dataset
+Source: Kaggle - Titanic: Machine Learning from Disaster
+
+Training Data: 891 passengers
+
+## Features
+- Passenger Class
+- Sex
+- Age
+- Fare
+- Embarked
+
+## Target
+Survived:
+- 0 = Not Survived
+- 1 = Survived
+
+## Machine Learning Model
+Logistic Regression
+
+## Data Preparation
+- Handle missing values
+- One-Hot Encoding
+- Split data into 80% training and 20% testing
+
+## Evaluation
+- Accuracy
+- Confusion Matrix
+
+## Tools
+- Python
+- Google Colab
+- Pandas
+- Scikit-learn
